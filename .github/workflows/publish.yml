@@ -1,0 +1,29 @@
+name: Publish npm
+
+# Una etiqueta vX.Y.Z publica @restart-labs/dni en GitHub Packages. Composer lee las etiquetas del repo directamente.
+on:
+  push:
+    tags: ['v*']
+
+jobs:
+  npm:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    defaults:
+      run:
+        working-directory: js
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          registry-url: https://npm.pkg.github.com
+          scope: '@restart-labs'
+      - run: npm install --no-audit --no-fund
+      - run: npm test
+      - run: npm version "${GITHUB_REF_NAME#v}" --no-git-tag-version --allow-same-version
+      - run: npm publish
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

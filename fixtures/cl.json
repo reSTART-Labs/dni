@@ -1,0 +1,271 @@
+{
+  "country": "CL",
+  "document": "RUT",
+  "cases": [
+    {
+      "input": "77.778.177-4",
+      "valid": true,
+      "normalized": "77778177-4",
+      "formatted": "77.778.177-4",
+      "company": true
+    },
+    {
+      "input": "76.524.351-3",
+      "valid": true,
+      "normalized": "76524351-3",
+      "formatted": "76.524.351-3",
+      "company": true
+    },
+    {
+      "input": "12.345.678-5",
+      "valid": true,
+      "normalized": "12345678-5",
+      "formatted": "12.345.678-5",
+      "company": false
+    },
+    {
+      "input": "1-9",
+      "valid": true,
+      "normalized": "1-9",
+      "formatted": "1-9",
+      "company": false
+    },
+    {
+      "input": "9-4",
+      "valid": true,
+      "normalized": "9-4",
+      "formatted": "9-4",
+      "company": false
+    },
+    {
+      "input": "999.999-K",
+      "valid": true,
+      "normalized": "999999-K",
+      "formatted": "999.999-K",
+      "company": false
+    },
+    {
+      "input": "1.000.000-9",
+      "valid": true,
+      "normalized": "1000000-9",
+      "formatted": "1.000.000-9",
+      "company": false
+    },
+    {
+      "input": "22.222.222-2",
+      "valid": true,
+      "normalized": "22222222-2",
+      "formatted": "22.222.222-2",
+      "company": false
+    },
+    {
+      "input": "99.999.999-9",
+      "valid": true,
+      "normalized": "99999999-9",
+      "formatted": "99.999.999-9",
+      "company": true
+    },
+    {
+      "input": "50.000.000-7",
+      "valid": true,
+      "normalized": "50000000-7",
+      "formatted": "50.000.000-7",
+      "company": true
+    },
+    {
+      "input": "49.999.999-2",
+      "valid": true,
+      "normalized": "49999999-2",
+      "formatted": "49.999.999-2",
+      "company": false
+    },
+    {
+      "input": "78.123.456-7",
+      "valid": true,
+      "normalized": "78123456-7",
+      "formatted": "78.123.456-7",
+      "company": true
+    },
+    {
+      "input": "11.111.111-1",
+      "valid": true,
+      "normalized": "11111111-1",
+      "formatted": "11.111.111-1",
+      "company": false
+    },
+    {
+      "input": "10.000.013-K",
+      "valid": true,
+      "normalized": "10000013-K",
+      "formatted": "10.000.013-K",
+      "company": false
+    },
+    {
+      "input": "10.000.004-0",
+      "valid": true,
+      "normalized": "10000004-0",
+      "formatted": "10.000.004-0",
+      "company": false
+    },
+    {
+      "input": "777781774",
+      "valid": true,
+      "normalized": "77778177-4",
+      "formatted": "77.778.177-4",
+      "company": true
+    },
+    {
+      "input": "77778177-4",
+      "valid": true,
+      "normalized": "77778177-4",
+      "formatted": "77.778.177-4",
+      "company": true
+    },
+    {
+      "input": " 77.778.177 - 4 ",
+      "valid": true,
+      "normalized": "77778177-4",
+      "formatted": "77.778.177-4",
+      "company": true
+    },
+    {
+      "input": "77,778,177-4",
+      "valid": true,
+      "normalized": "77778177-4",
+      "formatted": "77.778.177-4",
+      "company": true
+    },
+    {
+      "input": "10000013-k",
+      "valid": true,
+      "normalized": "10000013-K",
+      "formatted": "10.000.013-K",
+      "company": false
+    },
+    {
+      "input": "0012.345.678-5",
+      "valid": true,
+      "normalized": "12345678-5",
+      "formatted": "12.345.678-5",
+      "company": false
+    },
+    {
+      "input": "",
+      "valid": false,
+      "normalized": null,
+      "formatted": null,
+      "company": null
+    },
+    {
+      "input": "-",
+      "valid": false,
+      "normalized": null,
+      "formatted": null,
+      "company": null
+    },
+    {
+      "input": "4",
+      "valid": false,
+      "normalized": null,
+      "formatted": null,
+      "company": null
+    },
+    {
+      "input": "77.778.177-5",
+      "valid": false,
+      "normalized": null,
+      "formatted": null,
+      "company": null
+    },
+    {
+      "input": "77.778.177-K",
+      "valid": false,
+      "normalized": null,
+      "formatted": null,
+      "company": null
+    },
+    {
+      "input": "0-0",
+      "valid": false,
+      "normalized": null,
+      "formatted": null,
+      "company": null
+    },
+    {
+      "input": "00000000-0",
+      "valid": false,
+      "normalized": null,
+      "formatted": null,
+      "company": null
+    },
+    {
+      "input": "1K2-3",
+      "valid": false,
+      "normalized": null,
+      "formatted": null,
+      "company": null
+    },
+    {
+      "input": "123456789-0",
+      "valid": false,
+      "normalized": null,
+      "formatted": null,
+      "company": null
+    },
+    {
+      "input": "abc",
+      "valid": false,
+      "normalized": null,
+      "formatted": null,
+      "company": null
+    },
+    {
+      "input": "12.345.678",
+      "valid": false,
+      "normalized": null,
+      "formatted": null,
+      "company": null
+    },
+    {
+      "input": "K",
+      "valid": false,
+      "normalized": null,
+      "formatted": null,
+      "company": null
+    }
+  ],
+  "masks": [
+    {
+      "input": "",
+      "mask": ""
+    },
+    {
+      "input": "7",
+      "mask": "7"
+    },
+    {
+      "input": "77",
+      "mask": "7-7"
+    },
+    {
+      "input": "7777",
+      "mask": "777-7"
+    },
+    {
+      "input": "777781774",
+      "mask": "77.778.177-4"
+    },
+    {
+      "input": "77.778.177-k",
+      "mask": "77.778.177-K"
+    },
+    {
+      "input": "1k2k",
+      "mask": "12-K"
+    },
+    {
+      "input": "7777817741234",
+      "mask": "77.778.177-4"
+    }
+  ]
+}
